@@ -6,6 +6,14 @@ about:
   template: marquee
 ---
 
+::: {.portada-movil}
+Seminario de Patrimonio Documental y Digital 2027
+
+![](assets/images/logo-vertical_trans.png){.portada-movil-logo fig-alt="Voces del Archivo"}
+
+Reflexiones sobre el Patrimonio Documental Público en Chile
+:::
+
 ::: {.about-text-block}
 [¡Pronto más información!]{.coming-soon .font-flegrei}
 

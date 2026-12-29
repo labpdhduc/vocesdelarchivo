@@ -61,6 +61,17 @@ body {
   font-family: 'Flegrei', sans-serif;
 }
 
+@media (max-width: 576px) {
+  // Evita que el nombre del sitio se corte junto al menú
+  .navbar-title {
+    font-size: 0.85rem;
+  }
+
+  .navbar .navbar-brand-container {
+    max-width: calc(100% - 85px);
+  }
+}
+
 .about-image {
   max-height: none;
   object-fit: contain;
@@ -69,6 +80,36 @@ body {
 .about-text-block {
   margin-left: 27%;
   width: 73%;
+}
+
+// En pantallas chicas, el logo vertical con texto reemplaza al banner
+.portada-movil {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  .quarto-about-marquee .about-image-container {
+    display: none;
+  }
+
+  .portada-movil {
+    display: block;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  .portada-movil-logo {
+    width: 75%;
+    max-width: 320px;
+  }
+
+  .about-text-block {
+    margin-left: 0;
+    width: 100%;
+  }
 }
 
 .coming-soon {
@@ -142,5 +183,9 @@ body {
 
   .footer-financiamiento p {
     text-align: center;
+  }
+
+  .footer-logo {
+    height: 60px;
   }
 }
