@@ -1,5 +1,13 @@
 /*-- scss:defaults --*/
 
+// Se carga desde Google Fonts en _quarto.yml
+$font-family-sans-serif: 'Montserrat', sans-serif;
+
+// Mismos valores que --color-crema, --color-azul y --color-magenta
+$navbar-bg: #f0e8bb;
+$navbar-fg: #00338f;
+$navbar-hl: #fc238b;
+
 /*-- scss:rules --*/
 
 // Fuentes
@@ -41,6 +49,17 @@ body {
 }
 
 // Estilos
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.4em;
+}
+
+.navbar-title {
+  font-family: 'Flegrei', sans-serif;
+}
 
 .about-image {
   max-height: none;

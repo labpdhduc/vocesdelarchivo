@@ -6,6 +6,14 @@ project:
 website:
   title: "Voces del Archivo"
   site-url: "https://vocesdelarchivo.cl"
+  search: false
+  navbar:
+    title: "Voces del Archivo"
+    right:
+      - text: "inicio"
+        href: index.qmd
+      - text: "acerca del seminario"
+        href: acerca-de.qmd
   page-footer:
     center: |
       ::: {.footer-financiamiento}

@@ -1,0 +1,27 @@
+---
+title: "Acerca del seminario"
+---
+
+**Voces del Archivo** es un seminario interdisciplinario que reúne a comunidades, investigadores, archivistas, gestores culturales y estudiantes para reflexionar sobre el patrimonio documental chileno, tanto material como digital. A través de 10 mesas redondas y 4 talleres especializados, busca fortalecer redes colaborativas, intercambiar metodologías participativas y promover políticas públicas que democraticen el acceso al patrimonio documental y su gestión.
+
+- **Fecha:** 28 y 29 de abril de 2027
+- **Modalidad:** presencial y virtual
+- **Lugar:** Campus San Joaquín, Pontificia Universidad Católica de Chile
+- **Contacto:** [laboratoriopdhd@uc.cl](mailto:laboratoriopdhd@uc.cl)
+
+## Presentación
+
+El Laboratorio de Patrimonio Documental y Humanidades Digitales, en colaboración con el Archivo de la Facultad de Artes UC, el Diplomado en Gestión de Archivos y Colecciones Patrimoniales de las Artes de la Facultad de Artes UC, la Red Humanidades Digitales Chile, el Programa de Archivos Escolares UC (PAE), Wikimedistas de Chile, Programming Historian, la Red Ciencia, Tecnología y Sociedad (CTS) Chile y el Comité MoW Chile, invitan a investigadoras e investigadores, archivistas, bibliotecarias/os, conservadoras/es, museólogas/os, profesionales de la gestión documental, docentes, estudiantes, organizaciones comunitarias, entidades públicas, colectivos de memoria y personas vinculadas al patrimonio cultural y documental a presentar propuestas de ponencias, estudios de caso, experiencias profesionales y proyectos en desarrollo para el seminario Voces del Archivo.
+
+El encuentro busca generar un espacio interdisciplinario de reflexión, diálogo y formación sobre los desafíos contemporáneos de identificación, valoración, conservación, descripción, digitalización, preservación digital, acceso, reutilización y activación social del patrimonio documental.
+
+El patrimonio documental incluye documentos y conjuntos documentales en formato analógico o digital cuyo valor cultural, histórico, científico, educativo, social o comunitario es significativo y perdurable. Su pérdida, deterioro o inaccesibilidad supone un empobrecimiento de la memoria colectiva y de las posibilidades de conocimiento, investigación y participación pública. Asimismo, los materiales nacidos digitales —como bases de datos, sitios web, registros audiovisuales, redes sociales, software y objetos multimedia— requieren estrategias deliberadas de producción, gestión, mantenimiento y preservación para garantizar su acceso futuro (UNESCO, 2015).
+
+## Objetivos
+
+- Analizar críticamente las relaciones entre patrimonio documental, memoria, identidades, derechos culturales y producción de conocimiento.
+- Promover el intercambio entre instituciones de memoria, universidades, archivos, bibliotecas, museos, comunidades y organismos públicos.
+- Visibilizar experiencias de preservación, conservación material, digitalización y preservación digital.
+- Discutir políticas de acceso, descripción, interoperabilidad, reutilización, ética y gestión de derechos.
+- Fortalecer capacidades técnicas y metodológicas mediante talleres especializados.
+- Favorecer la difusión de investigaciones, proyectos colaborativos y experiencias territoriales vinculadas al patrimonio documental.
